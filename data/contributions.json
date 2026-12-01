@@ -1,17 +1,17 @@
 {
   "username": "shivanjayb",
-  "generated_at": "2026-11-30T08:52:27Z",
+  "generated_at": "2026-12-01T16:28:59Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-11-30"
+    "start": "2025-12-01",
+    "end": "2026-12-01"
   },
   "total_contributions": 233,
   "active_days": 48,
   "avg_per_active_day": 4.9,
   "current_streak": {
-    "length": 1,
-    "start": "2026-11-29",
-    "end": "2026-11-29"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
     "length": 5,
@@ -23,10 +23,6 @@
     "count": 25
   },
   "monthly": [
-    {
-      "month": "2025-11",
-      "total": 0
-    },
     {
       "month": "2025-12",
       "total": 0
@@ -74,13 +70,13 @@
     {
       "month": "2026-11",
       "total": 34
+    },
+    {
+      "month": "2026-12",
+      "total": 0
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0
-    },
     {
       "date": "2025-12-01",
       "count": 0
@@ -1539,6 +1535,10 @@
     },
     {
       "date": "2026-11-30",
+      "count": 0
+    },
+    {
+      "date": "2026-12-01",
       "count": 0
     }
   ]
